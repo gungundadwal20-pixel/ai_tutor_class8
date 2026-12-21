@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+accelerate
+sentence-transformers
+numpy
+haystack-ai
+faiss-haystack
+sentence-transformers-haystack
